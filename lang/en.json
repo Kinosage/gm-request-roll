@@ -1,0 +1,182 @@
+{
+  "GRR": {
+    "Title": "Request Check",
+    "Hero": {
+      "Kicker": "GM's Table",
+      "Sub": "Pick who rolls and what. Each player gets an on-screen prompt and rolls through the system's own dialog.",
+      "FateSub": "One player rolls a plain die, and you read the result however you like."
+    },
+    "Mode": {
+      "Check": "Check",
+      "Fate": "Fate Die"
+    },
+    "Players": "Players",
+    "All": "All",
+    "FromTokens": "Tokens",
+    "FromTokensHint": "Selects the players of the tokens you control",
+    "Random": "Random",
+    "NoPlayers": "No connected players.",
+    "Player": {
+      "Offline": "offline",
+      "NoChar": "no character"
+    },
+    "Level": "level {n}",
+    "Check": "Check",
+    "Search": "Search checks…",
+    "NoChecks": "No checks available. Connected players need an assigned character.",
+    "NoMatch": "No check with that name.",
+    "Cat": {
+      "all": "All",
+      "perception": "Perception",
+      "save": "Saves",
+      "skill": "Skills",
+      "lore": "Lores",
+      "ability": "Abilities"
+    },
+    "DC": "Difficulty Class",
+    "DCShort": "DC",
+    "DCByLevel": "suggestions for level {n} (pick a check to fit the character)",
+    "DCByCheck": "suggestions from the character's {check} {mod}",
+    "DCByCheckAvg": "suggestions from the chosen characters' average {check} ({mod})",
+    "HiddenDC": "DC hidden from players",
+    "Diff": {
+      "veryEasy": "Very easy",
+      "easy": "Easy",
+      "normal": "Normal",
+      "hard": "Hard",
+      "veryHard": "Very hard",
+      "incredible": "Incredible"
+    },
+    "FortuneLabel": "Roll twice",
+    "AdvantageLabel": "Advantage",
+    "Normal": "Normal",
+    "Fortune": "Fortune",
+    "Misfortune": "Misfortune",
+    "Advantage": "Advantage",
+    "Disadvantage": "Disadvantage",
+    "Bonus": "Bonus / penalty",
+    "GmBonus": "GM Bonus",
+    "ShowDC": "Show DC",
+    "ShowDCHint": "Players see the DC in the prompt and in chat",
+    "Secret": "Secret",
+    "SecretHint": "Blind roll: only the GM sees the result",
+    "Note": "Message to the players",
+    "NotePlaceholder": "E.g.: a creak echoes behind the door…",
+    "Recent": "Recent requests",
+    "Forget": "clear",
+    "Send": "Send request",
+    "Summary": {
+      "PickPlayers": "Pick one or more players.",
+      "PickCheck": "Pick the check.",
+      "PickOne": "Pick or draw a player.",
+      "Check": "{check} for {who}",
+      "Fate": "{die} for {who}"
+    },
+    "Fate": {
+      "Title": "Fate Die",
+      "Die": "Die",
+      "Hint": "No modifiers and no DC: just the die. You see the result in chat.",
+      "NotePlaceholder": "E.g.: fate decides whether the bridge holds…",
+      "Flavor": "Fate Die ({die})"
+    },
+    "Prompt": {
+      "Kicker": "The GM requests a check",
+      "FateKicker": "The GM requests a {die}",
+      "FateSub": "Roll a {die}. The GM will interpret the result.",
+      "Roll": "Roll",
+      "RollDie": "Roll {die}",
+      "Later": "Later"
+    },
+    "Tray": {
+      "One": "1 pending check",
+      "Many": "{n} pending checks"
+    },
+    "Chat": {
+      "Speaker": "Game Master",
+      "Kicker": "GM Request",
+      "Fallback": "The GM requested {what} from {names}.",
+      "Progress": "{rolled} of {n} rolled",
+      "Remind": "Remind",
+      "Close": "Close"
+    },
+    "Status": {
+      "Pending": "waiting",
+      "Later": "later",
+      "Rolled": "rolled",
+      "Closed": "closed"
+    },
+    "Degree": {
+      "critSuccess": "Critical success",
+      "success": "Success",
+      "fail": "Failure",
+      "critFail": "Critical failure"
+    },
+    "Count": {
+      "critSuccess": "{n} critical",
+      "success": "{n} success",
+      "fail": "{n} failure",
+      "critFail": "{n} critical failure"
+    },
+    "Notif": {
+      "AllDone": "All {n} players rolled {what}{summary}.",
+      "OneDone": "{name} rolled {what}: {total}{degree}.",
+      "Reminded": "Prompt sent again to {n} player(s).",
+      "NobodyPending": "No connected player still owes the roll.",
+      "NoTokens": "None of the selected tokens belongs to a connected player."
+    },
+    "Warn": {
+      "GMOnly": "Only the GM can request checks.",
+      "NoTarget": "Pick at least one player.",
+      "NoCharacter": "None of the chosen players has an assigned character."
+    },
+    "Err": {
+      "NoCharacter": "You don't have a character assigned to roll this check.",
+      "RollFailed": "Could not find or roll this check on your character.",
+      "Unsupported": "GM Request Roll doesn't support the \"{system}\" system yet."
+    },
+    "Hub": {
+      "Blurb": "Request checks from players with an on-screen prompt and follow the results live in chat.",
+      "Open": "Request check",
+      "Fate": "Fate Die",
+      "Remind": "Remind pending",
+      "Pending": "My pending checks",
+      "Sheet": "Request a check from this character"
+    },
+    "Setting": {
+      "Fate": {
+        "Name": "Extra rule: Fate Die",
+        "Hint": "Adds the Fate Die mode: one player (picked or drawn) rolls a plain die for the GM to interpret."
+      },
+      "Chat": {
+        "Name": "Request card in chat",
+        "Hint": "Public shows the card to everyone. Private shows it only to the GM and the players called.",
+        "Public": "Public",
+        "Private": "Private (GM and called players)"
+      },
+      "ShowDC": {
+        "Name": "Show DC by default",
+        "Hint": "Opens the window with \"Show DC\" on."
+      },
+      "Close": {
+        "Name": "Close the window on send",
+        "Hint": "Turn off to send several requests in a row without reopening the window."
+      },
+      "Done": {
+        "Name": "Notify when everyone has rolled",
+        "Hint": "For the GM: a notification with a summary when the last player rolls."
+      },
+      "Fx": {
+        "Name": "Token effects",
+        "Hint": "A runic circle on tokens that must roll and a burst in the result's color."
+      },
+      "Dim": {
+        "Name": "Dim the screen on prompt",
+        "Hint": "Slightly dims the background when a GM request arrives."
+      },
+      "Sound": {
+        "Name": "Prompt sound",
+        "Hint": "Plays a short sound when a GM request arrives."
+      }
+    }
+  }
+}

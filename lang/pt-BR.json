@@ -1,0 +1,182 @@
+{
+  "GRR": {
+    "Title": "Pedir Teste",
+    "Hero": {
+      "Kicker": "Mesa do Mestre",
+      "Sub": "Escolha quem rola e o quê. Cada jogador recebe um aviso na tela e rola pela janela do sistema.",
+      "FateSub": "Um jogador joga um dado simples, e você interpreta o resultado como quiser."
+    },
+    "Mode": {
+      "Check": "Teste",
+      "Fate": "Dado do Destino"
+    },
+    "Players": "Jogadores",
+    "All": "Todos",
+    "FromTokens": "Tokens",
+    "FromTokensHint": "Seleciona os jogadores dos tokens que você está controlando",
+    "Random": "Sortear",
+    "NoPlayers": "Nenhum jogador conectado.",
+    "Player": {
+      "Offline": "offline",
+      "NoChar": "sem personagem"
+    },
+    "Level": "nível {n}",
+    "Check": "Teste",
+    "Search": "Buscar teste…",
+    "NoChecks": "Nenhum teste disponível. Os jogadores conectados precisam ter um personagem atribuído.",
+    "NoMatch": "Nenhum teste com esse nome.",
+    "Cat": {
+      "all": "Todos",
+      "perception": "Percepção",
+      "save": "Resistências",
+      "skill": "Perícias",
+      "lore": "Saberes",
+      "ability": "Atributos"
+    },
+    "DC": "Classe de Dificuldade",
+    "DCShort": "CD",
+    "DCByLevel": "sugestões para o nível {n} (escolha um teste para ajustar ao personagem)",
+    "DCByCheck": "sugestões pelo {check} {mod} do personagem",
+    "DCByCheckAvg": "sugestões pela média de {check} ({mod}) dos escolhidos",
+    "HiddenDC": "CD escondida dos jogadores",
+    "Diff": {
+      "veryEasy": "Muito fácil",
+      "easy": "Fácil",
+      "normal": "Normal",
+      "hard": "Difícil",
+      "veryHard": "Muito difícil",
+      "incredible": "Incrível"
+    },
+    "FortuneLabel": "Rolar duas vezes",
+    "AdvantageLabel": "Vantagem",
+    "Normal": "Normal",
+    "Fortune": "Fortuna",
+    "Misfortune": "Infortúnio",
+    "Advantage": "Vantagem",
+    "Disadvantage": "Desvantagem",
+    "Bonus": "Bônus / penalidade",
+    "GmBonus": "Bônus do Mestre",
+    "ShowDC": "Mostrar CD",
+    "ShowDCHint": "Os jogadores veem a CD no aviso e no chat",
+    "Secret": "Secreto",
+    "SecretHint": "Rolagem às cegas: só o Mestre vê o resultado",
+    "Note": "Recado para os jogadores",
+    "NotePlaceholder": "Ex.: um estalo ecoa atrás da porta…",
+    "Recent": "Pedidos recentes",
+    "Forget": "limpar",
+    "Send": "Enviar pedido",
+    "Summary": {
+      "PickPlayers": "Escolha um ou mais jogadores.",
+      "PickCheck": "Escolha o teste.",
+      "PickOne": "Escolha ou sorteie um jogador.",
+      "Check": "{check} para {who}",
+      "Fate": "{die} para {who}"
+    },
+    "Fate": {
+      "Title": "Dado do Destino",
+      "Die": "Dado",
+      "Hint": "Sem modificadores nem CD: é só o dado. O resultado aparece para você no chat.",
+      "NotePlaceholder": "Ex.: o destino decide se a ponte aguenta…",
+      "Flavor": "Dado do Destino ({die})"
+    },
+    "Prompt": {
+      "Kicker": "O Mestre pede um teste",
+      "FateKicker": "O Mestre pede um {die}",
+      "FateSub": "Jogue um {die}. O Mestre interpreta o resultado.",
+      "Roll": "Rolar",
+      "RollDie": "Jogar {die}",
+      "Later": "Depois"
+    },
+    "Tray": {
+      "One": "1 teste pendente",
+      "Many": "{n} testes pendentes"
+    },
+    "Chat": {
+      "Speaker": "Mestre",
+      "Kicker": "Pedido do Mestre",
+      "Fallback": "O Mestre pediu {what} a {names}.",
+      "Progress": "{rolled} de {n} rolaram",
+      "Remind": "Lembrar",
+      "Close": "Encerrar"
+    },
+    "Status": {
+      "Pending": "aguardando",
+      "Later": "depois",
+      "Rolled": "rolou",
+      "Closed": "encerrado"
+    },
+    "Degree": {
+      "critSuccess": "Sucesso crítico",
+      "success": "Sucesso",
+      "fail": "Falha",
+      "critFail": "Falha crítica"
+    },
+    "Count": {
+      "critSuccess": "{n} crítico(s)",
+      "success": "{n} sucesso(s)",
+      "fail": "{n} falha(s)",
+      "critFail": "{n} falha(s) crítica(s)"
+    },
+    "Notif": {
+      "AllDone": "Os {n} jogadores rolaram {what}{summary}.",
+      "OneDone": "{name} rolou {what}: {total}{degree}.",
+      "Reminded": "Aviso reenviado para {n} jogador(es).",
+      "NobodyPending": "Ninguém conectado está devendo a rolagem.",
+      "NoTokens": "Nenhum token selecionado pertence a um jogador conectado."
+    },
+    "Warn": {
+      "GMOnly": "Só o Mestre pode pedir testes.",
+      "NoTarget": "Escolha ao menos um jogador.",
+      "NoCharacter": "Nenhum dos jogadores escolhidos tem personagem atribuído."
+    },
+    "Err": {
+      "NoCharacter": "Você não tem um personagem atribuído para rolar este teste.",
+      "RollFailed": "Não foi possível encontrar ou rolar este teste no seu personagem.",
+      "Unsupported": "O GM Request Roll ainda não tem suporte ao sistema \"{system}\"."
+    },
+    "Hub": {
+      "Blurb": "Peça testes aos jogadores com aviso na tela e acompanhe os resultados ao vivo no chat.",
+      "Open": "Pedir teste",
+      "Fate": "Dado do Destino",
+      "Remind": "Lembrar pendentes",
+      "Pending": "Meus testes pendentes",
+      "Sheet": "Pedir teste a este personagem"
+    },
+    "Setting": {
+      "Fate": {
+        "Name": "Regra extra: Dado do Destino",
+        "Hint": "Adiciona o modo Dado do Destino: um jogador (escolhido ou sorteado) joga um dado simples para o Mestre interpretar."
+      },
+      "Chat": {
+        "Name": "Cartão do pedido no chat",
+        "Hint": "Público mostra o cartão para todos. Privado mostra só para o Mestre e os jogadores chamados.",
+        "Public": "Público",
+        "Private": "Privado (Mestre e chamados)"
+      },
+      "ShowDC": {
+        "Name": "Mostrar a CD por padrão",
+        "Hint": "Começa a janela com \"Mostrar CD\" ligado."
+      },
+      "Close": {
+        "Name": "Fechar a janela ao enviar",
+        "Hint": "Desligue para pedir vários testes seguidos sem reabrir a janela."
+      },
+      "Done": {
+        "Name": "Avisar quando todos rolarem",
+        "Hint": "Para o Mestre: uma notificação com o resumo quando o último jogador rolar."
+      },
+      "Fx": {
+        "Name": "Efeitos nos tokens",
+        "Hint": "Círculo rúnico nos tokens que devem rolar e um estouro na cor do resultado."
+      },
+      "Dim": {
+        "Name": "Escurecer a tela no aviso",
+        "Hint": "Escurece levemente o fundo quando chega um pedido do Mestre."
+      },
+      "Sound": {
+        "Name": "Som do aviso",
+        "Hint": "Toca um som curto quando chega um pedido do Mestre."
+      }
+    }
+  }
+}
